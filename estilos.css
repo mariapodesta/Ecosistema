@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+}
+
+#portada{
+    min-height: 100vh;
+    background-image: url(img/fondo.jpg);
+    background-size: cover;
+    background-position: center bottom 40%;
+    color:white;
+    text-align: center;
+}
+
+header{
+    padding: 1em;
+    min-height: 15vh;
+    align-content: center;
+}
+
+#logo{
+    font-family: "Libre Bodoni", serif;
+    color:white;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.2em;
+    display: inline-block;
+}
+
+nav a{
+    color:white;
+    margin: 0 1em;
+}
+
+#textos{
+    min-height: 85vh;
+    align-content: center;
+    padding: 1em;
+}
+
+#portada h1{
+    font-family: "Libre Bodoni", serif;
+    font-size: 2.8em;
+}
+
+#portada h2{
+    font-weight: 300;
+    position: relative;
+    top:-0.6em;
+    left:-1em;
+}
+
+#portada #textos a{
+    background-color: white;
+    color:#201613;
+    padding: 0.5em 1em;
+    display: inline-block;
+    border-radius: 50px;
+    margin-top: 1em;
+}
+
+#portada #textos #invertido{
+    background-color: rgba(0, 0, 0, 0.422);
+    border:1px solid white;
+    color:white;
+}
+
+#eco{
+    background-color: #131e12;
+    color:white;
+    min-height: 100vh;
+    align-content: center;
+    padding: 1em;
+}
+
+#eco h2{
+    font-family: "Libre Bodoni", serif;
+    color:rgba(255, 255, 255, 0.523);
+    text-align: center;
+    font-size: 3em;
+}
+
+/* TABLET */
+
+@media all and (min-width:768px){
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #logo{
+           margin: 0;
+    }
+
+    #textos{
+        font-size: 1.3em;
+    }
+}
+
+/* DESKTOP */
+
+@media all and (min-width:1200px){
+    #portada h1{
+        font-size: 4.5em; 
+    }
+
+    #portada h2{
+        font-size: 2.5em;
+        font-weight: 200;
+    }
+}
